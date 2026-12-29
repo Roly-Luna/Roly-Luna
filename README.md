@@ -14,4 +14,4 @@ Computer Science student at UPC (Lima, Peru) focused on **AI agents, backend dev
 - **Cloud:** AWS, Azure
 
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/roly-lunat) · [Kaggle](https://www.kaggle.com/rolyluna) · roly.lunat@gmail.com
+[LinkedIn](https://www.linkedin.com/in/roly-lunat) · [Kaggle](https://www.kaggle.com/rolyluna) · rolyhans.luna@gmail.com
